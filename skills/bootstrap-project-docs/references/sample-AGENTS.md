@@ -38,8 +38,9 @@ acme-app — 一个虚构的 SaaS 看板工具（仅作 bootstrap-project-docs �
 
 ## 提交与确认
 
-- `npm test` 通过后，可直接在功能分支上提交并推送；开 PR、合并进 `main`、发版、建 issue 前先问人。
-- 建议每完成一个能验证的小步就提交一次；上下文被压缩后，先看 `git log` 和未合并的 PR 再接着做。
+- 每完成一个小需求、`npm test` 通过，就在功能分支上提交并推送，不必等人确认；提交说明写做了什么、为什么、验证结果、下一步。
+- 开 PR、合并进 `main`、发版、建 issue 前先问人。
+- 上下文压缩后，先看 `git status`、`git log --oneline main..HEAD` 和未合并的 PR，确认做到哪一步再继续。
 
 ## 工作流
 
